@@ -35,7 +35,7 @@ class RAGPipeline:
 
         llm = ChatGoogleGenerativeAI(
             model=self.config["model"],
-            temperature=self.config["temperature"],
+           
         )
         self.structured_llm = llm.with_structured_output(RAGResponse)
 
