@@ -1,0 +1,72 @@
+[
+  {
+    "id": "q01",
+    "question": "How many days per week can full-time employees work remotely, and what are the core collaboration hours?",
+    "reference": "Full-time employees can work remotely up to 3 days per week, and core collaboration hours are 10:00 AM to 4:00 PM IST.",
+    "expected_source": "company_handbook.md",
+    "should_abstain": false
+  },
+  {
+    "id": "q02",
+    "question": "How many days of annual leave do employees receive, and how many unused days can roll over?",
+    "reference": "Employees receive 18 days of paid annual leave per calendar year, and up to 6 unused annual leave days roll over into the next year.",
+    "expected_source": "company_handbook.md",
+    "should_abstain": false
+  },
+  {
+    "id": "q03",
+    "question": "How far in advance must leave longer than 5 consecutive business days be requested?",
+    "reference": "Requests for leave longer than 5 consecutive business days must be submitted at least 14 days in advance via the HR portal.",
+    "expected_source": "company_handbook.md",
+    "should_abstain": false
+  },
+  {
+    "id": "q04",
+    "question": "What command should the on-call engineer run if ERR_504_GATEWAY spikes after deployment?",
+    "reference": "If ERR_504_GATEWAY exceeds 1.5% for 5 consecutive minutes after deployment, run `deploy-ctl rollback --env prod`.",
+    "expected_source": "company_handbook.md",
+    "should_abstain": false
+  },
+  {
+    "id": "q05",
+    "question": "Where are production secrets stored, how often are they rotated, and how fast must security incidents be reported?",
+    "reference": "All secrets are stored in HashiCorp Vault, rotated every 90 days, and suspected security incidents must be reported to secops@novatech.internal within 30 minutes.",
+    "expected_source": "company_handbook.md",
+    "should_abstain": false
+  },
+  {
+    "id": "q06",
+    "question": "How is network lifetime defined in a Wireless Sensor Network?",
+    "reference": "Network lifetime is the number of data collection rounds or overall life in minutes until the first sensor node in the WSN dies.",
+    "expected_source": "wsn.pdf",
+    "should_abstain": false
+  },
+  {
+    "id": "q07",
+    "question": "What are the typical hardware specifications of a WSN sensor node?",
+    "reference": "A typical sensor node has 4-8 MHz processing, 4 KB of RAM, 128 KB flash, and preferably 916 MHz radio frequency.",
+    "expected_source": "wsn.pdf",
+    "should_abstain": false
+  },
+  {
+    "id": "q08",
+    "question": "What are the main components of a WSN system?",
+    "reference": "The components of a WSN system are sensor node, relay node, actor node, cluster head, gateway, and base station.",
+    "expected_source": "wsn.pdf",
+    "should_abstain": false
+  },
+  {
+    "id": "q09",
+    "question": "What is the company dress code?",
+    "reference": "",
+    "expected_source": null,
+    "should_abstain": true
+  },
+  {
+    "id": "q10",
+    "question": "What is the operating battery voltage of a WSN sensor node?",
+    "reference": "",
+    "expected_source": null,
+    "should_abstain": true
+  }
+]

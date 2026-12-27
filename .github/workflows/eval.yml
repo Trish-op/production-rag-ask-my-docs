@@ -1,0 +1,45 @@
+name: RAG Evaluation Gate
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rag-eval:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Ingest documents into ChromaDB
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+        run: python src/ingest.py
+
+      - name: Run Ragas faithfulness & guardrail gate
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+        run: python -m eval.run_eval
+
+      - name: Upload evaluation report artifact
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: rag-eval-report
+          path: eval/latest_report.json

@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+langchain
+langchain-chroma
+langchain-text-splitters
+langchain-google-genai
+pypdf
+python-dotenv
+tiktoken
+rank-bm25
+sentence-transformers
+pyyaml
+pydantic
+ragas
+openai
